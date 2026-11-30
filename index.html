@@ -130,10 +130,14 @@
   <article class="day" id="2026-11-30" aria-labelledby="day-2026-11-30">
     <div class="day-head">
       <h2 id="day-2026-11-30">30 November 2026</h2>
-      <p>A full check of the app before handover: every button, link and page in every portal, and every step in the life of a loan, looking for dead ends. No page or button was found unconnected. The places where staff could get stuck are fixed. 14 changes.</p>
+      <p>A full check of the app before handover: every button, link and page in every portal, and every step in the life of a loan, looking for dead ends. No page or button was found unconnected. The places where staff could get stuck are fixed, walk-in drafts are easier to manage, and the applications list can be filtered and sorted by column. 31 changes.</p>
       <nav class="jump" aria-label="Sections for 30 November 2026">
-        <a href="#d30-stuck">No more dead ends <b>8</b></a>
-        <a href="#d30-clear">Clearer messages <b>5</b></a>
+        <a href="#d30-stuck">No more dead ends <b>9</b></a>
+        <a href="#d30-drafts">Walk-in drafts <b>3</b></a>
+        <a href="#d30-list">Applications list <b>5</b></a>
+        <a href="#d30-staff">Staff setup <b>2</b></a>
+        <a href="#d30-clear">Clearer messages <b>6</b></a>
+        <a href="#d30-polish">Easier to use <b>5</b></a>
         <a href="#d30-dark">Dark mode <b>1</b></a>
       </nav>
     </div>
@@ -142,32 +146,32 @@
       <h3 id="d30-stuck-title">No more dead ends <small>Loans and payouts, Cash &amp; Bank, Employees, Walk-in application</small></h3>
       <ol class="cards">
         <li class="card">
-          <div class="card-top"><h4>Close a signed loan that was never paid out</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Close a signed loan that was never paid out</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>If a client signed and then never came for the money, the loan could only be cancelled in the first 5 days. After that there was no button to close it, and the client could never apply again because they “already had a loan in progress”.</p><p class="side now"><span>Now</span>A signed loan with no money paid out can be cancelled at any time under <strong>More actions → Cancel this unpaid loan</strong>. The 5-day limit still applies once the money has gone out.</p></div>
           <p class="why"><strong>Why:</strong> A loan nobody could close blocked the client for good.</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Loan officers can close their own cash shift</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Loan officers can close their own cash shift</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>A loan officer who took cash for a loan that wasn’t assigned to them could not close their shift: it failed with “Application not found”, and only a Director could close it.</p><p class="side now"><span>Now</span>The shift closes normally, whoever the loan is assigned to.</p></div>
           <p class="why"><strong>Why:</strong> Taking the cash was allowed, so closing the shift has to be too.</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>A Director can set their own duties and approval limit</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>A Director can set their own duties and approval limit</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>On their own page in Employees, a Director could not see the <strong>Financial duties &amp; limits</strong> card, so a company with one Director had no way to give that Director an approval limit or the finance duty.</p><p class="side now"><span>Now</span>The card shows on the Director’s own page as well.</p></div>
           <p class="why"><strong>Why:</strong> LendMo has one Director; without this, larger loans and write-offs could not be approved by anyone.</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Clear message when a client’s saved document is missing</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Clear message when a client’s saved document is missing</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>Submitting a walk-in application failed with “Unable to complete this operation. Please retry” when one of the client’s saved files could not be found. Retrying never worked.</p><p class="side now"><span>Now</span>The message names the document, for example “The saved ID card file can’t be found. Upload it again in the client’s record, then submit.”</p></div>
           <p class="why"><strong>Why:</strong> Staff need to know what to fix, not to keep retrying.</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>“This record changed” no longer sticks</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>“This record changed” no longer sticks</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>After “This record changed. Refresh”, pressing a button with no fields (such as <strong>I’ll pay this out</strong>) kept failing with the same message until you left the loan and came back.</p><p class="side now"><span>Now</span>The next press sends a fresh request and works.</p></div>
           <p class="why"><strong>Why:</strong> Found while checking every step of a loan for dead ends.</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Way back from a walk-in application that won’t open</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Way back from a walk-in application that won’t open</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>If a walk-in draft could not be opened, the page showed only the error, with no button back to the list of clients.</p><p class="side now"><span>Now</span>A <strong>Back to walk-in applications</strong> button shows above the error. A problem loading the list of applications in progress is now shown too, instead of an empty list.</p></div>
           <p class="why"><strong>Why:</strong> No screen should leave staff with nowhere to go.</p>
         </li>
@@ -181,6 +185,79 @@
           <div class="compare"><p class="side before"><span>Before</span>In the trail above the page title (for example <strong>Home / Loan applications / Walk-in application</strong>) only <strong>Home</strong> was a link.</p><p class="side now"><span>Now</span>Every step before the page you are on is a link back to it. An open application or walk-in adds its own last step, so the page name before it takes you back to the list.</p></div>
           <p class="why"><strong>Why:</strong> Staff expect to click the trail to go back, the way websites work.</p>
         </li>
+        <li class="card">
+          <div class="card-top"><h4>Decline a request left over on a closed loan</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>If a loan was written off, cancelled or its payout came back while a write-off or correction request was waiting, finance couldn’t approve or decline the request. It stayed on the list.</p><p class="side now"><span>Now</span>Finance can decline it with a reason. The loan and accounting entries don’t change. Approving a request on a closed loan is still blocked.</p></div>
+          <p class="why"><strong>Why:</strong> Old requests stayed on the list and couldn’t be cleared.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="group" id="d30-drafts" aria-labelledby="d30-drafts-title">
+      <h3 id="d30-drafts-title">Walk-in drafts <small>Walk-in application</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Looking at a client no longer starts a draft</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Opening a client on the Walk-in page saved a draft straight away, even if nothing was typed. It showed as “in progress” for all staff. Opening a colleague’s draft listed you as the last person to save it.</p><p class="side now"><span>Now</span>Nothing shows for other staff until someone makes a change or presses <strong>Save draft</strong>. Opening a colleague’s draft leaves their name on it.</p></div>
+          <p class="why"><strong>Why:</strong> A wrong click looked like a real application.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Leaving a walk-in saves your changes</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Leaving by the page trail, sidebar or browser Back with unsaved changes closed and reopened the application, and asked if you wanted to discard changes.</p><p class="side now"><span>Now</span>Your changes are saved as you leave. Logging out saves them too. You are only asked first if saving isn’t working, and a message shows if the last save fails. Closing the browser tab still warns you.</p></div>
+          <p class="why"><strong>Why:</strong> Staff shouldn’t lose an amount they have just entered, or be told it will be lost when it won’t.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Carry on a draft started at another branch</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Staff linked to one branch could be told “Choose your assigned branch” when they continued a draft started at another branch.</p><p class="side now"><span>Now</span>The draft opens with your own branch selected.</p></div>
+          <p class="why"><strong>Why:</strong> Any authorised member of staff should be able to continue a client’s application.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="group" id="d30-list" aria-labelledby="d30-list-title">
+      <h3 id="d30-list-title">Applications list <small>Loan applications</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>The Status column shows only the status</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Under each status was a long list of checks still to do, which made rows very tall. The Director’s All Applications list showed it too.</p><p class="side now"><span>Now</span>Only the status shows. The checks are still on the application’s <strong>Decision</strong> step.</p></div>
+          <p class="why"><strong>Why:</strong> The list is for finding applications; the checks matter once you open one.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Filter and sort by column</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Branch managers and loan officers could only search, or filter by branch and status. They couldn’t sort the list.</p><p class="side now"><span>Now</span>Every column except Action has its own filter under its heading, including amount and date ranges. Click a heading to sort up, then down, then back to the normal order. Print and Export follow your filters and sorting. If nothing matches, the filters stay on screen so you can change or clear them.</p></div>
+          <p class="why"><strong>Why:</strong> Staff need to find the right application quickly.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>View stays in reach</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>In smaller windows you had to scroll the applications list sideways to reach <strong>View</strong>.</p><p class="side now"><span>Now</span>The Action column stays on screen.</p></div>
+          <p class="why"><strong>Why:</strong> Opening an application shouldn’t need scrolling.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Directors can filter and sort by column too</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The Director’s All Applications list had a search box and filters for branch, status group and month, and could only be sorted by date. Opening an application cleared them.</p><p class="side now"><span>Now</span>Every column except Action can be filtered and sorted, as in the branch list. Search, the month filter and the tabs are still there. Your filters are still there when you come back from an application. Print and Export follow them.</p></div>
+          <p class="why"><strong>Why:</strong> Directors look through the most applications, across every branch.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>The Director’s list shows the right status</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Every approved application said “Offer ready to sign”, even when the client had signed or the loan had been paid out.</p><p class="side now"><span>Now</span>Each one shows its real status, such as <strong>Signed, waiting for payout</strong> or <strong>Paid out</strong>.</p></div>
+          <p class="why"><strong>Why:</strong> A paid-out loan looked as if the client still had to sign.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="group" id="d30-staff" aria-labelledby="d30-staff-title">
+      <h3 id="d30-staff-title">Staff setup <small>Employees, Branches, Director’s Overview</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Branch staff start with the E600 approval limit</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>New branch managers and loan officers started with an approval limit of 0. Changing someone’s role or branch also set it back to 0.</p><p class="side now"><span>Now</span>Branch managers and loan officers get an E600 limit when they’re added to a branch, or their role or branch changes. Head office staff, and anyone not in a branch, start at 0. They still can’t approve loans until a Director gives them the <strong>Make loan decisions</strong> duty. Role and branch changes still clear duties. Other existing staff keep their current limit.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo’s rule is that branch staff can approve loans up to E600.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Directors are told when nobody can handle money</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>If nobody had a money duty, its buttons were hidden from everyone with no explanation.</p><p class="side now"><span>Now</span>The Director’s to-do list says which duties nobody has, such as “Nobody can check payouts yet”, and links to Employees. Only staff who can sign in are counted.</p></div>
+          <p class="why"><strong>Why:</strong> A new branch could get stuck at its first payout or repayment.</p>
+        </li>
       </ol>
     </section>
 
@@ -188,29 +265,65 @@
       <h3 id="d30-clear-title">Clearer messages <small>Overview, Loans and payouts, Loan servicing, borrower portal, Settings</small></h3>
       <ol class="cards">
         <li class="card">
-          <div class="card-top"><h4>Expired offers are no longer listed as “waiting to sign”</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Expired offers are no longer listed as “waiting to sign”</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>The to-do list said “1 client is waiting to sign” with a <strong>Record signing</strong> button even when the offer had expired and could not be signed.</p><p class="side now"><span>Now</span>It says “1 offer has expired” and opens the application, where the offer can be cancelled and reopened for a fresh one.</p></div>
           <p class="why"><strong>Why:</strong> The to-do list should only ask for things that can be done.</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Warning before recording a payout for the wrong amount</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Warning before recording a payout for the wrong amount</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>Typing the wrong amount when recording a mobile-money payout saved it as “doesn’t match”, and the loan was stuck until that money was recorded as coming back.</p><p class="side now"><span>Now</span>If the amount is not the loan amount, LendMo asks first: go back and fix it, or confirm that this amount really was sent.</p></div>
           <p class="why"><strong>Why:</strong> A typing mistake should not lock a loan.</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Write-off and correction requests say who can decide</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Write-off and correction requests say who can decide</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>For staff without the finance duty, the Approve and Decline buttons were greyed out with no reason.</p><p class="side now"><span>Now</span>A line under the buttons says who can decide and that a Director sets duties in Employees.</p></div>
           <p class="why"><strong>Why:</strong> A greyed-out button with no reason looks broken.</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>The client sees one loan reference</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>The client sees one loan reference</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>On Apply for a loan, the “You already have a loan in progress” notice showed a different reference number from the one on the client’s loan.</p><p class="side now"><span>Now</span>The notice shows the loan’s own reference, the same one as everywhere else.</p></div>
           <p class="why"><strong>Why:</strong> Two numbers for one loan is confusing when a client phones the branch.</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Small tidy-ups</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Small tidy-ups</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>Settings → Appearance had a “Dashboard defaults” section that changed nothing. “Send payment reminders now” on Customer support said “0 reminders sent” when reminders were switched off. The Loan applications page highlighted no tab. Branch setup showed a Cashbook link to staff who can’t open it. While a client filled in an application, a brief connection drop could replace the form with an error.</p><p class="side now"><span>Now</span>The unused section is removed, the reminder message says reminders are switched off, <strong>All applications</strong> is highlighted, the link shows only to staff who can use it, and the form stays on screen.</p></div>
           <p class="why"><strong>Why:</strong> Found by a check of every button, link and page in every portal.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Note boxes stop at the right length</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Some staff note boxes allowed more text than could be saved, so a long note was only refused when you saved it.</p><p class="side now"><span>Now</span>The notes for application decisions, signing and reopening, the shared notes box for payouts, repayments and refunds, and the reason for a write-off or correction decision all stop at 1,000 characters. Boxes that can save more still allow more.</p></div>
+          <p class="why"><strong>Why:</strong> It’s better to find out while typing than after writing a long note.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="group" id="d30-polish" aria-labelledby="d30-polish-title">
+      <h3 id="d30-polish-title">Easier to use <small>Notifications, Walk-in application, Director’s Overview, Loans and payouts, borrower portal</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Choose dates in notification history</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Notification history was one long list, so finding a day meant scrolling.</p><p class="side now"><span>Now</span>Choose a from date, a to date or both. Only the latest 200 notifications are listed, and a message says so if you have that many.</p></div>
+          <p class="why"><strong>Why:</strong> It was hard to find what happened on a particular day.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>The walk-in form uses staff wording</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The walk-in form spoke to staff as if they were the borrower, such as “how much you need”.</p><p class="side now"><span>Now</span>The loan step talks about the client, such as “how much the client needs”. LendMo’s declaration hasn’t changed, and borrowers see the same wording as before.</p></div>
+          <p class="why"><strong>Why:</strong> Staff fill in this form for the client.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>The payouts chart names the right month</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The Director’s chart could say “Oct to date” in November if nothing had been recorded for November yet.</p><p class="side now"><span>Now</span>It only says “to date” for the current month. Otherwise it says which month the chart goes up to, such as “Up to Oct”.</p></div>
+          <p class="why"><strong>Why:</strong> The old label was wrong.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Loans that need action come first</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>On Loans and payouts, a loan waiting for payout could be on a later page.</p><p class="side now"><span>Now</span>Loans waiting for payout come first, then payouts to check, then offers to sign. The rest stay in the same order. Print and Export use this order too.</p></div>
+          <p class="why"><strong>Why:</strong> Urgent loans were easy to miss.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>“Apply for a loan” hides when it can’t be used</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The button at the top of the page and the link on the Documents page showed even when the borrower already had a loan or application open.</p><p class="side now"><span>Now</span>Both are hidden until the borrower can apply again. The sidebar item is still there and explains why they can’t apply yet.</p></div>
+          <p class="why"><strong>Why:</strong> The button led to a page saying they couldn’t apply.</p>
         </li>
       </ol>
     </section>
