@@ -122,11 +122,173 @@
     <p class="eyebrow">LendMo loan app</p>
     <h1>What’s changed in the app</h1>
     <p class="lead">Every change to the LendMo loan app, explained simply. Newest first. Each change shows how it worked before and how it works now.</p>
-    <p class="updated">Last updated 30 November 2026</p>
+    <p class="updated">Last updated 1 December 2026</p>
     <p class="how"><span><i class="swatch before" aria-hidden="true"></i>Before: how it used to work</span><span><i class="swatch now" aria-hidden="true"></i>Now: how it works today</span></p>
   </header>
 
   <!-- Newest day first. Copy this whole <article> to start a new day. -->
+  <article class="day" id="2026-12-01" aria-labelledby="day-2026-12-01">
+    <div class="day-head">
+      <h2 id="day-2026-12-01">1 December 2026</h2>
+      <p>Fixes from checking the app against the test checklist: money totals, blocked payouts, applications, the audit trail and clearer wording. 25 changes.</p>
+      <nav class="jump" aria-label="Sections for 1 December 2026">
+        <a href="#d01-money">Money and payouts <b>7</b></a>
+        <a href="#d01-apply">Applications and clients <b>11</b></a>
+        <a href="#d01-staff">Staff and records <b>5</b></a>
+        <a href="#d01-look">How pages look <b>2</b></a>
+      </nav>
+    </div>
+
+    <section class="group" id="d01-money" aria-labelledby="d01-money-title">
+      <h3 id="d01-money-title">Money and payouts <small>Capital Pool, Overview, Loans and payouts</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Available funds include shared accounts</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Available funds left out accounts that don’t belong to one branch, such as shared wallets, so the surplus or shortfall could be wrong.</p><p class="side now"><span>Now</span>Shared accounts are included. If a balance is missing, or money is recorded in an account that has been removed, the company total shows “—” and the page explains why. This may happen more often until every account has an opening balance.</p></div>
+          <p class="why"><strong>Why:</strong> A total with money missing is misleading.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>The loan page says when a payout is blocked</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A loan could say “Next: pay out” when one of its checks had expired. Staff only found out after pressing the button, and some expired checks couldn’t be redone.</p><p class="side now"><span>Now</span>The loan page says why the payout is blocked and hides <strong>I’ll pay this out</strong>. Staff who review applications get <strong>Review checks</strong> and can redo the checks. Others are told who to ask. The final checks before a payout haven’t changed.</p></div>
+          <p class="why"><strong>Why:</strong> Staff need to know before the client is waiting for the money.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Shorter receipt numbers</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Receipt numbers were too long to read out or quote.</p><p class="side now"><span>Now</span>New receipts use a short number such as <strong>RCPT-414F9EA0-02</strong>. Receipts already issued keep their number.</p></div>
+          <p class="why"><strong>Why:</strong> Clients and staff need to quote them easily.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Receipts show the client’s name</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Printed and PDF receipts didn’t say who had paid.</p><p class="side now"><span>Now</span>The client’s name is on both. It’s left out if the loan has no name recorded.</p></div>
+          <p class="why"><strong>Why:</strong> A receipt should say who it belongs to.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Statements leave out blank company details</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Statements said “Registration number not yet recorded” when a detail was blank.</p><p class="side now"><span>Now</span>Blank details are left out. They’ll appear once they’re entered in Settings.</p></div>
+          <p class="why"><strong>Why:</strong> Clients shouldn’t see unfinished text on their statement.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Repayment notices have one name</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The same document was called both an invoice and a notice, and its list showed dates like 2026-11-25.</p><p class="side now"><span>Now</span>It’s called a <strong>Repayment notice</strong> everywhere, with dates like 25 Nov 2026. The notice numbers haven’t changed.</p></div>
+          <p class="why"><strong>Why:</strong> Two names made it look like two documents.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Declined requests say “Declined”</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Finance requests that were turned down said “Not received”.</p><p class="side now"><span>Now</span>They say <strong>Declined</strong>. Repayments that didn’t arrive still say “Not received”.</p></div>
+          <p class="why"><strong>Why:</strong> A request is declined; only a payment can be “not received”.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="group" id="d01-apply" aria-labelledby="d01-apply-title">
+      <h3 id="d01-apply-title">Applications and clients <small>Apply for a loan, Walk-in application, Clients, Applicants, Pending My Approval</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Interest and total before submitting</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Check and submit showed the loan amount, but not the interest or the total to pay back.</p><p class="side now"><span>Now</span>It shows the same cost breakdown as the loan step, for borrowers and staff.</p></div>
+          <p class="why"><strong>Why:</strong> People should see the full cost before they submit.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Registered clients are found sooner</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Staff could fill in most of Add client before finding out that the client was already registered.</p><p class="side now"><span>Now</span>The app checks at each <strong>Save and continue</strong>, then takes staff back to the ID number and explains what to do. It still checks again at the final save.</p></div>
+          <p class="why"><strong>Why:</strong> It saves staff from typing everything twice.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Warning before a second application</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Staff only found out a client already had an application when they submitted another one.</p><p class="side now"><span>Now</span>The walk-in client list warns staff about an open application or loan. A second application is still stopped when it’s submitted.</p></div>
+          <p class="why"><strong>Why:</strong> Staff can check before they start.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Searches no longer say there are no records</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>If a search or filter found nothing, Applicants and Declined and sent back could say there were no records at all.</p><p class="side now"><span>Now</span>They say nothing matches and let you clear the search or filters. If only one tab is empty, they say that instead.</p></div>
+          <p class="why"><strong>Why:</strong> It looked as if records had disappeared.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>The approval queue lists the right documents</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>It showed extra payslips as “Not uploaded” when they weren’t needed, and left out the proof of address and employment contract.</p><p class="side now"><span>Now</span>It shows every document that’s needed, plus any others that were uploaded or asked for.</p></div>
+          <p class="why"><strong>Why:</strong> Reviewers need to see exactly what’s missing.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>The ID number error goes away once it’s fixed</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The error stayed after the date of birth was corrected.</p><p class="side now"><span>Now</span>The ID number is checked again when the date of birth changes.</p></div>
+          <p class="why"><strong>Why:</strong> The error was no longer true.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Employment contract is on the first list</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The first document list left out the employment contract.</p><p class="side now"><span>Now</span>It shows <strong>Employment contract (if employed)</strong> until an employment type is chosen.</p></div>
+          <p class="why"><strong>Why:</strong> People can get all their documents ready first.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Staff forms refer to the client</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Staff were told to “Enter your first name” and “Check your details”.</p><p class="side now"><span>Now</span>Messages on staff forms refer to the client. Borrowers still see “your”, and the declaration hasn’t changed.</p></div>
+          <p class="why"><strong>Why:</strong> Staff are entering someone else’s details.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>New walk-ins say “No changes yet”</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A new walk-in application said “Unsaved changes” before anyone typed anything.</p><p class="side now"><span>Now</span>It says <strong>No changes yet</strong> until something changes.</p></div>
+          <p class="why"><strong>Why:</strong> There was nothing to save.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Clearer application messages</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Messages said “customer” instead of “client”, and a one-payment loan was described as “over 1 months”.</p><p class="side now"><span>Now</span>They say “client” and “one payment”.</p></div>
+          <p class="why"><strong>Why:</strong> They match the rest of the app.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Only suggests calling when there’s a number</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The loan officer card told borrowers to call their branch even when no number was shown.</p><p class="side now"><span>Now</span>It suggests calling only when there’s a number.</p></div>
+          <p class="why"><strong>Why:</strong> Borrowers couldn’t follow the advice.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="group" id="d01-staff" aria-labelledby="d01-staff-title">
+      <h3 id="d01-staff-title">Staff and records <small>Audit trail, Branches, Employees, Cash &amp; Bank</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>The audit trail says who was affected</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Entries such as a deactivated account or a payout didn’t show which staff member or loan was affected, and some used system wording.</p><p class="side now"><span>Now</span>Entries use plain wording, such as <strong>Payout claimed</strong>. They show the staff member, client or loan affected when the app can identify them. Client names only appear for staff who are allowed to see them. Recent branch activity works the same way, and the audit export has a new <strong>Client / loan</strong> column.</p></div>
+          <p class="why"><strong>Why:</strong> You can see what happened without opening other pages.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>A correct message when staff are deactivated</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The message didn’t describe the change correctly.</p><p class="side now"><span>Now</span>It says <strong>They can no longer open the staff pages</strong>.</p></div>
+          <p class="why"><strong>Why:</strong> The message should say what really happens.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Staff sign out to the staff page</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Signing out of the staff portal opened the borrower sign-in page.</p><p class="side now"><span>Now</span>Staff go to the staff sign-in page. Borrowers still go to theirs.</p></div>
+          <p class="why"><strong>Why:</strong> Staff don’t have to find their sign-in page again.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>One name for each thing</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The Capital Pool used both “Pool total” and “Pool budget”, and the menu said “Shift” for the Shifts page.</p><p class="side now"><span>Now</span>It’s <strong>Pool budget</strong> and <strong>Shifts</strong> everywhere.</p></div>
+          <p class="why"><strong>Why:</strong> The names now match.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>No error codes in messages</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Some branch, cashbook and staff errors ended with a code such as [400].</p><p class="side now"><span>Now</span>Only the explanation is shown.</p></div>
+          <p class="why"><strong>Why:</strong> The code didn’t help anyone fix the problem.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="group" id="d01-look" aria-labelledby="d01-look-title">
+      <h3 id="d01-look-title">How pages look <small>All staff pages</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Easier to read in dark mode</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Branch email links, the “things to sort out” heading in approvals and the selected All button were hard to read in dark mode.</p><p class="side now"><span>Now</span>They use clearer dark mode colours.</p></div>
+          <p class="why"><strong>Why:</strong> All text should be easy to read in both modes.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>The top bar stays the same height</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>On a computer, its height changed between pages. It was tallest on Branches.</p><p class="side now"><span>Now</span>It stays the same height on the main pages. <strong>Add branch</strong> and <strong>Add staff member</strong> are now just below it.</p></div>
+          <p class="why"><strong>Why:</strong> The page no longer jumps when you change sections.</p>
+        </li>
+      </ol>
+    </section>
+  </article>
+
   <article class="day" id="2026-11-30" aria-labelledby="day-2026-11-30">
     <div class="day-head">
       <h2 id="day-2026-11-30">30 November 2026</h2>
