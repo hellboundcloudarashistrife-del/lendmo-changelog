@@ -11,7 +11,53 @@
   LendMo change log: a public page, written for anyone (not developers). Edit this file directly.
   - Each change is one <li class="card">: a short title, Before, Now and a "Why" line, in plain words.
   - Group cards by the screen they're on (<section class="group">). Newest day first.
-  - To add a day: copy one <article class="day"> block, paste it straight after the header
+  - To add a day: copy one   <article class="day" id="day-2026-12-02">
+    <h2 id="day-2026-12-02-title">2 December 2026</h2>
+    <p class="day-intro">Eight repairs from the workflow review: payout wallets, test-money labelling, messages that stay with their loan, correction instructions, branch readiness, audit search and statement payout details.</p>
+    <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Payouts only offer wallets that can actually pay</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The payout form listed every company wallet. Picking the wrong one — a shared wallet when the branch has its own, or another branch's wallet — only failed after the form was sent.</p><p class="side now"><span>Now</span>The form offers only the wallets the server accepts for that loan: the branch's own once it has any, otherwise the shared ones, always matching the client's provider. When none fit, the form says so and points the owner to Lending settings. Cash payouts are unaffected.</p></div>
+          <p class="why">Operations</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Adding a wallet no longer removes the branch's others</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Adding a payout wallet from the branch setup page silently dropped every wallet the branch already had.</p><p class="side now"><span>Now</span>Wallets are added next to the existing ones. The setup page lists everything the branch has, and a second wallet can be added even after setup is finished.</p></div>
+          <p class="why">Branch setup</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Test wallets are marked everywhere, and can't take real repayments</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Borrowers were asked to send money to demo wallet numbers with nothing saying they were not real.</p><p class="side now"><span>Now</span>Test loans and test wallets now say “Test only — do not send real money” wherever repayment numbers appear. The server refuses a real loan's repayment sent to a test wallet, and test wallets never appear on a real loan's statement. Owners mark a wallet as test-only in Lending settings.</p></div>
+          <p class="why">Repayments</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>A finished payout message no longer follows you to another loan</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>After recording a payout, the success message could appear on a different loan you opened next.</p><p class="side now"><span>Now</span>Each message belongs to the loan and page it came from. Switching loans or sections never shows it somewhere it doesn't belong, and a slow answer can't overwrite newer data.</p></div>
+          <p class="why">Operations</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Answered correction requests stop telling clients to correct</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>After a client sent their corrections, the page still showed the old “what we need from you” instructions next to buttons that were gone.</p><p class="side now"><span>Now</span>The instructions show only while corrections are really being waited for. Once sent, the client sees “Corrections received — awaiting review” instead.</p></div>
+          <p class="why">Borrower application</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Branch setup counts duties correctly and says exactly what's missing</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>“Duties and approval limits” could stay undone even with the right people in place, because officers limited to their own clients were ignored and only the first page of staff was checked.</p><p class="side now"><span>Now</span>Readiness is worked out on the server from everyone at the branch, however their records are limited. Inactive and disabled people never count, sender and checker must be different people, and the step says exactly what is still missing.</p></div>
+          <p class="why">Branch setup</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Audit search finds the client and loan reference you can see</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Searching a borrower's name or the loan reference shown in the audit trail found nothing, even when the entry displayed them.</p><p class="side now"><span>Now</span>Search matches what each viewer actually sees — including the client name and short loan reference — and nothing more. Hidden details still can't be found by anyone not allowed to see them.</p></div>
+          <p class="why">Audit trail</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Statements show the confirmed payout</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Statements had the right principal, repayments and balance, but left out the payout date and transaction reference shown in the portal.</p><p class="side now"><span>Now</span>Statements — on screen, printed and PDF — include the confirmed payout's amount, date, method and reference, with the destination masked. Payouts that are pending, failed or reversed never appear as successful.</p></div>
+          <p class="why">Statements</p>
+        </li>
+    </ol>
+  </article>
+  <article class="day"> block, paste it straight after the header
     note, change its date and id, update the day links and the "Last updated" date.
   - Keep internal questions and anything private OFF this page; it is public.
   Publish with: npm run changelog:publish
@@ -122,15 +168,82 @@
     <p class="eyebrow">LendMo loan app</p>
     <h1>What’s changed in the app</h1>
     <p class="lead">Every change to the LendMo loan app, explained simply. Newest first. Each change shows how it worked before and how it works now.</p>
-    <p class="updated">Last updated 1 December 2026</p>
+    <p class="updated">Last updated 7 December 2026</p>
     <p class="how"><span><i class="swatch before" aria-hidden="true"></i>Before: how it used to work</span><span><i class="swatch now" aria-hidden="true"></i>Now: how it works today</span></p>
   </header>
 
   <!-- Newest day first. Copy this whole <article> to start a new day. -->
+  <article class="day" id="2026-12-07" aria-labelledby="day-2026-12-07">
+    <div class="day-head">
+      <h2 id="day-2026-12-07">7 December 2026</h2>
+      <p>A tidier money summary on Capital Pool and the Director’s Overview. 1 change.</p>
+      <nav class="jump" aria-label="Sections for 7 December 2026">
+        <a href="#d07-money">Money and payouts <b>1</b></a>
+      </nav>
+    </div>
+
+    <section class="group" id="d07-money" aria-labelledby="d07-money-title">
+      <h3 id="d07-money-title">Money and payouts <small>Capital Pool, Director’s Overview</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Less text in the Available funds box</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>When some balances were missing, the Available funds box filled up with a long paragraph: the subtotal, how many branches had balances, Cashbook instructions and when to ask for help. A second note sat under the boxes too.</p><p class="side now"><span>Now</span>The box just says <strong>Company total incomplete</strong> (or that every balance is included). The subtotal, branch count and Cashbook steps sit under <strong>Balance details</strong> below the boxes, which opens with one click.</p></div>
+          <p class="why"><strong>Why:</strong> The summary should be readable at a glance; the explanation is there when someone needs it.</p>
+        </li>
+      </ol>
+    </section>
+  </article>
+
+  <article class="day" id="2026-12-01-cashbooks" aria-labelledby="day-2026-12-01-cashbooks">
+    <div class="day-head">
+      <h2 id="day-2026-12-01-cashbooks">Cashbook records</h2>
+      <p>Bank entries, transfers between accounts, corrections, slips on every money record, a full transactions page and a detailed finance audit trail. 6 changes.</p>
+      <nav class="jump" aria-label="Sections for the cashbook records update">
+        <a href="#cbx-money">Cashbook <b>6</b></a>
+      </nav>
+    </div>
+
+    <section class="group" id="cbx-money" aria-labelledby="cbx-money-title">
+      <h3 id="cbx-money-title">Money and payouts <small>Cash &amp; Bank, Operations, Audit trail</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Record bank entries</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Money in or out of a bank account that wasn&rsquo;t loan money &mdash; owner money, bank charges, interest &mdash; had nowhere to go, so cashbook balances drifted away from the real accounts.</p><p class="side now"><span>Now</span><strong>Record bank entry</strong> on the Cashbook page writes it straight into the account: owner money in or out, bank fees, expenses, interest received, or other money, which waits in a holding account until the accountant sorts it. Balances change immediately, a reference is required, and the same reference can&rsquo;t be used twice &mdash; even against loan payments, float or banking. Directors are told about every entry.</p></div>
+          <p class="why"><strong>Why:</strong> The cashbooks must match the real bank accounts, or every figure built on them is wrong.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Transfer money between accounts</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Moving the company&rsquo;s own money between accounts couldn&rsquo;t be recorded without pretending it was income or a cost.</p><p class="side now"><span>Now</span><strong>Transfer money</strong> moves money between bank accounts, written on both sides together so company funds never change. Transfers involving mobile-money wallets are recorded under Operations, where a second person must check them before anything moves &mdash; and can reject them with a reason, which frees the reference. Cash boxes are never part of a wallet transfer.</p></div>
+          <p class="why"><strong>Why:</strong> Transfers are not income or expenses; treating them as either corrupts the books.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Corrections that never rewrite history</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A mistyped cashbook entry could not be fixed safely.</p><p class="side now"><span>Now</span><strong>Correct this entry</strong> on the Transactions page reverses the whole entry as a new record dated today &mdash; counted with the original for opening balances, so the pair cancels exactly even if the opening date changes later. The original always stays; each entry can be corrected once; a correction can&rsquo;t be corrected. Cash entries follow the shift rules: inside an open shift only its own person corrects, and after closing the money must really be back in someone&rsquo;s open shift on the same cash box. A shift with any saved cash difference can never have its entries corrected. Banked cash keeps its original bank date because the money never reached the bank.</p></div>
+          <p class="why"><strong>Why:</strong> Money records must be corrected by reversal, never by erasing &mdash; the audit trail depends on it.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Slips on every money record</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Only some money records could carry the slip or statement, and a failed retry could delete a slip that a saved record pointed to.</p><p class="side now"><span>Now</span>Every new entry &mdash; bank entries, transfers, corrections, float, banking, expenses and wallet movements &mdash; can carry a PDF or photo up to 10&nbsp;MB. Each upload attempt gets its own file, so a failed retry can never damage a saved slip. Opening a slip needs access to every account it touches and every view is written to the audit trail.</p></div>
+          <p class="why"><strong>Why:</strong> The paperwork is the proof behind every figure.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>A full transactions page</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The transactions page showed only counted money after the opening date, with no way to search it.</p><p class="side now"><span>Now</span>Every confirmed movement can be shown, with money from before the opening balance clearly labelled and never counted in totals. Filters cover search, type, direction, amount range, person and dates, with filtered totals counted separately from the full figures. Export to Excel includes every match &mdash; or refuses rather than making a partial file. Branch managers never see shared-account details, but keep their own branch&rsquo;s cash entries; removed accounts stay readable for directors, outside company totals.</p></div>
+          <p class="why"><strong>Why:</strong> Staff must be able to answer &ldquo;where did this money go&rdquo; without asking a developer.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>A detailed finance audit trail</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Audit entries for money movements were thin, and account names or amounts could reach staff without finance access.</p><p class="side now"><span>Now</span>Every recording, check, rejection, correction and slip view writes its own detailed entry with the accounts, direction, amount and reference. Cashbook changes keep their old and new values, including reactivations and branch moves. Staff without finance access see only the date and broad action &mdash; never account names, amounts or balances, even through search.</p></div>
+          <p class="why"><strong>Why:</strong> The trail is only evidence if it is complete and stays inside the right eyes.</p>
+        </li>
+      </ol>
+    </section>
+  </article>
+
   <article class="day" id="2026-12-01" aria-labelledby="day-2026-12-01">
     <div class="day-head">
       <h2 id="day-2026-12-01">1 December 2026</h2>
-      <p>Fixes from checking the app against the test checklist: money totals, blocked payouts, applications, the audit trail and clearer wording. 25 changes.</p>
+      <p>Fixes from checking the app against the test checklist: money totals, blocked payouts, applications, the audit trail and clearer wording. 29 changes.</p>
       <nav class="jump" aria-label="Sections for 1 December 2026">
         <a href="#d01-money">Money and payouts <b>7</b></a>
         <a href="#d01-apply">Applications and clients <b>11</b></a>
@@ -284,6 +397,31 @@
           <div class="card-top"><h4>The top bar stays the same height</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>On a computer, its height changed between pages. It was tallest on Branches.</p><p class="side now"><span>Now</span>It stays the same height on the main pages. <strong>Add branch</strong> and <strong>Add staff member</strong> are now just below it.</p></div>
           <p class="why"><strong>Why:</strong> The page no longer jumps when you change sections.</p>
+        </li>
+      </ol>
+    </section>
+      <section class="group" id="d01-clients" aria-labelledby="d01-clients-title">
+      <h3 id="d01-clients-title">Client accounts, ID checks and reminders <small>My loans, Add client, Walk-in application, Application review, Send payment reminders, Notifications</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Clients can add their branch application to their account</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>If a client applied at a branch and then signed up themselves, staff had to link their application.</p><p class="side now"><span>Now</span>Clients can confirm their email and enter their ID number to add their branch application and loan. Staff can still invite clients, create accounts and link applications themselves.</p></div>
+          <p class="why"><strong>Why:</strong> Clients should be able to see their branch loan in their own account.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Staff are warned when an ID doesn’t match the date of birth</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Staff weren’t told when the first six digits of a 13-digit ID didn’t match the date of birth.</p><p class="side now"><span>Now</span>Staff see a warning when they add a client, check an application before submitting it, or review one. They can still continue. Borrowers applying online still have to correct it.</p></div>
+          <p class="why"><strong>Why:</strong> It’s a reminder to check the ID card for a typing mistake.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Overdue reminders in the app and by email</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Clients with an account only got overdue reminders by email if they chose to. Reminders sent with the button weren’t counted towards the reminder limit.</p><p class="side now"><span>Now</span>Overdue reminders always use both. Clients without an account can only be emailed. Other payment reminders still follow the client’s choices. Reminders sent with the button now count towards the same limit as automatic ones. <strong>Automatic emails haven’t been switched on yet.</strong></p></div>
+          <p class="why"><strong>Why:</strong> Clients need to know when a repayment is overdue.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Staff can see what happened to reminder emails</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The reminders page said reminders ran automatically every 15 minutes, even when they were off. Emails waiting to be sent to clients without an account were recorded as sent.</p><p class="side now"><span>Now</span>The page explains what the button does. For each overdue reminder, it shows whether the email is waiting, sent, delivered, failed, not confirmed or not sent.</p></div>
+          <p class="why"><strong>Why:</strong> Staff need to know who to phone.</p>
         </li>
       </ol>
     </section>
