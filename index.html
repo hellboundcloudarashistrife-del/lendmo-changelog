@@ -173,6 +173,50 @@
   </header>
 
   <!-- Newest day first. Copy this whole <article> to start a new day. -->
+  <article class="day" id="2026-12-10-security" aria-labelledby="day-2026-12-10-security">
+    <div class="day-head">
+      <h2 id="day-2026-12-10-security">10 December 2026: security</h2>
+      <p>Fixes from the security audit. 6 changes.</p>
+      <nav class="jump" aria-label="Sections for security"><a href="#d10s">Security <b>6</b></a></nav>
+    </div>
+
+    <section class="group" id="d10s" aria-labelledby="d10s-title">
+      <h3 id="d10s-title">Security <small>Settings, staff, sign-in</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Wallet number changes need a second person</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A Director could change the company wallet numbers on their own, straight away.</p><p class="side now"><span>Now</span>A change waits until another Director or the admin officer approves it. One change can wait at a time.</p></div>
+          <p class="why"><strong>Why:</strong> Wallet numbers decide where clients&rsquo; money goes.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>New businesses can&rsquo;t sign up on the live site</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Anyone with an email could create a company and send emails from LendMo&rsquo;s address.</p><p class="side now"><span>Now</span>Sign-up is closed on live unless it is switched on.</p></div>
+          <p class="why"><strong>Why:</strong> Security audit.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Switched-off staff lose their sign-in</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A switched-off staff member was refused access but could still sign in.</p><p class="side now"><span>Now</span>Their sign-in is switched off and their open sessions end. Switching them on again restores it.</p></div>
+          <p class="why"><strong>Why:</strong> Security audit.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Clients must change a branch-set password first</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Only the screen asked them to.</p><p class="side now"><span>Now</span>The server refuses everything else until they do.</p></div>
+          <p class="why"><strong>Why:</strong> Security audit.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Viewing client details is recorded</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Only document views were recorded.</p><p class="side now"><span>Now</span>Opening a client&rsquo;s full details is recorded in the activity log too.</p></div>
+          <p class="why"><strong>Why:</strong> Security audit.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Stronger browser protection and updated Firebase</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Older Firebase library, fewer headers.</p><p class="side now"><span>Now</span>Extra security headers, and a newer Firebase library with security fixes.</p></div>
+          <p class="why"><strong>Why:</strong> Security audit.</p>
+        </li>
+      </ol>
+    </section>
+  </article>
+
   <article class="day" id="2026-12-10-requests" aria-labelledby="day-2026-12-10-requests">
     <div class="day-head">
       <h2 id="day-2026-12-10-requests">10 December 2026: LendMo&rsquo;s remaining requests</h2>
