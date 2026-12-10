@@ -176,9 +176,9 @@
   <article class="day" id="2026-12-10" aria-labelledby="day-2026-12-10">
     <div class="day-head">
       <h2 id="day-2026-12-10">10 December 2026</h2>
-      <p>Mobile-money providers in every provider menu. 1 change.</p>
+      <p>Mobile-money providers in every provider menu. 2 changes.</p>
       <nav class="jump" aria-label="Sections for 10 December 2026">
-        <a href="#d10-wallets">Wallets and providers <b>1</b></a>
+        <a href="#d10-wallets">Wallets and providers <b>2</b></a>
       </nav>
     </div>
 
@@ -189,6 +189,92 @@
           <div class="card-top"><h4>MTN MoMo and eMali are offered in the provider menus</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>A business that signed up started with no providers. Someone had to type the provider names into a text box in Lending settings first, and until then the Provider menus for wallets, branch payout wallets and the client's MoMo number were empty.</p><p class="side now"><span>Now</span>Lending settings show MTN MoMo and eMali as tick boxes, already ticked for a new business, with a box to add another provider. The ticked providers fill every Provider menu. A branch's payout wallet can pick MTN MoMo or eMali even before the settings are saved, and a provider a wallet uses can't be unticked by mistake.</p></div>
           <p class="why"><strong>Why:</strong> On the live site the mobile-money provider menu was empty when filling in the form.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Lending settings can be saved with just the providers</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A company that had never saved its providers saw MTN MoMo and eMali ticked, but the Save button stayed greyed out until some other setting was changed.</p><p class="side now"><span>Now</span>Save is available straight away, so the ticked providers can be saved on their own.</p></div>
+          <p class="why"><strong>Why:</strong> Found while switching on lending on the live site.</p>
+        </li>
+      </ol>
+    </section>
+  </article>
+
+  <article class="day" id="2026-12-08-money" aria-labelledby="day-2026-12-08-money">
+    <div class="day-head">
+      <h2 id="day-2026-12-08-money">8 December 2026: money, reminders and reports</h2>
+      <p>The second part of LendMo&rsquo;s answers: interest, arrears, write-offs, reminders, wallet entries, corrections, shifts and reports, plus fixes from the audit. 13 changes.</p>
+      <nav class="jump" aria-label="Sections for 8 December 2026: money, reminders and reports">
+        <a href="#d08b-money">Money and reports <b>13</b></a>
+      </nav>
+    </div>
+
+    <section class="group" id="d08b-money" aria-labelledby="d08b-money-title">
+      <h3 id="d08b-money-title">Money, reminders and reports <small>Loans, Operations, Cash &amp; Bank, Reports</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Full interest when a loan is paid off early</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Paying off early cancelled interest that wasn&rsquo;t due yet.</p><p class="side now"><span>Now</span>The amount to pay off includes the full interest. Arrangements already made stay as they were.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo&rsquo;s answer. Their lawyer is asked to confirm it.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Arrears interest on the original loan</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Arrears interest was 25% of the overdue amount.</p><p class="side now"><span>Now</span>Each full month a payment is overdue, 25% of the original loan amount is added, never more in total than the principal still owed. Charges already added stay.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo&rsquo;s answer.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Reversed payments on written-off loans</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A reversed payment on a written-off loan was written off again automatically.</p><p class="side now"><span>Now</span>The amount shows as owed again. Only the admin officer can write it off again, with a reason.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo wants a person to decide.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Cash payout slip</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>There was no slip for a client to sign for cash.</p><p class="side now"><span>Now</span><strong>Print cash payout slip</strong> gives a slip with the client, loan, amount and signature lines.</p></div>
+          <p class="why"><strong>Why:</strong> Proof the client received the cash.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>New reminder schedule</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Overdue reminders went weekly, at most 4 times.</p><p class="side now"><span>Now</span>Every day for 7 days after a missed payday, then weekly until the next payday, then the same again. Directors and the collections officer can change it. Automatic reminders and emails are still off on the live app.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo&rsquo;s answer. Their lawyer is asked to confirm it.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Money in and out between MoMo numbers</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>MoMo-to-MoMo money could only be recorded as funding, withdrawals or transfers.</p><p class="side now"><span>Now</span><strong>Money in (income)</strong> and <strong>Money out (expense)</strong> entries, checked by a second person. A MoMo fee with the same reference is part of the same entry, shown separately. New wallet-to-wallet transfers are no longer allowed.</p></div>
+          <p class="why"><strong>Why:</strong> It matches the single line on the MoMo statement.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Choose the date of a correction</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Corrections were always dated today.</p><p class="side now"><span>Now</span>Staff choose today or the original entry&rsquo;s date. Cash corrected after its shift closed is always dated today.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo&rsquo;s answer.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Closing a shift that doesn&rsquo;t balance</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A Director closing with a difference didn&rsquo;t have to confirm the exact amount.</p><p class="side now"><span>Now</span>Staff still can&rsquo;t close it. A Director sees the exact difference, confirms it and gives a reason. The difference stays open until someone with the finance duty sorts it out.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo&rsquo;s answer.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Five new reports</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Some of the reports LendMo uses daily were missing.</p><p class="side now"><span>Now</span>Daily cash control, Capital paid out, Receipts, Age analysis and Management summary, each with From and To dates and a <strong>Today</strong> button, and Excel downloads.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo&rsquo;s answer. Layouts will follow Mbabane&rsquo;s examples.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Arrears interest stops after three months</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Arrears interest could be added for as long as a payment stayed overdue.</p><p class="side now"><span>Now</span>It is added for at most three months.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo&rsquo;s first answers.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>One MoMo reference for both sides of a move</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Moving money between two company wallets was refused on the second entry as already recorded. A transfer to the bank could not carry its fee.</p><p class="side now"><span>Now</span>Money out of one wallet and money in to the other can share the reference, once each. A transfer to the bank can include its MoMo fee.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo: the same reference number is one transaction.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Early-payment wording</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The agreement said clients could pay early without a penalty.</p><p class="side now"><span>Now</span>It says they can pay early and the full interest is still charged. A lawyer still needs to check this.</p></div>
+          <p class="why"><strong>Why:</strong> It now matches how the app works.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Other branches can no longer see full client records</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A staff member could type another branch&rsquo;s client ID and get their full details, and saw every branch&rsquo;s saved walk-ins.</p><p class="side now"><span>Now</span>Only the client&rsquo;s own branch and company-wide staff can open those details and saved walk-ins.</p></div>
+          <p class="why"><strong>Why:</strong> Found in the 10 December audit. LendMo said other branches should see only enough to know someone is a client.</p>
         </li>
       </ol>
     </section>
