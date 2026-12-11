@@ -176,9 +176,35 @@
   <article class="day" id="2026-12-11" aria-labelledby="day-2026-12-11">
     <div class="day-head">
       <h2 id="day-2026-12-11">11 December 2026</h2>
-      <p>Following LendMo&rsquo;s answers of 10 December, and the system audit of 10 December. 6 changes.</p>
-      <nav class="jump" aria-label="Sections for 11 December 2026"><a href="#d11-money">Cash &amp; Bank and corrections <b>4</b></a> <a href="#d11">Settings <b>2</b></a></nav>
+      <p>Following LendMo&rsquo;s answers of 10 December, and the system audit of 10 December. 10 changes.</p>
+      <nav class="jump" aria-label="Sections for 11 December 2026"><a href="#d11-money">Cash &amp; Bank and corrections <b>4</b></a> <a href="#d11-clients">Client accounts <b>4</b></a> <a href="#d11">Settings <b>2</b></a></nav>
     </div>
+
+    <section class="group" id="d11-clients" aria-labelledby="d11-clients-title">
+      <h3 id="d11-clients-title">Client accounts <small>Accounts made at the branch, imports, invites</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Accounts made at the branch confirm their email before adding other applications</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>An account staff created with a temporary password counted as email-confirmed, so whoever knew that password could add the client&rsquo;s other branch applications by ID number.</p><p class="side now"><span>Now</span>The account works straight away as before, but the client confirms their email (we send the link once they choose their own password) before other branch applications can be added to it.</p></div>
+          <p class="why"><strong>Why:</strong> System audit, 10 December: staff type the email and know the password, so it proves nothing.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>&ldquo;Choose your own password&rdquo; really needs a new password</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A client could skip the forced password change without changing the password staff gave them.</p><p class="side now"><span>Now</span>The account opens only once the password has really changed.</p></div>
+          <p class="why"><strong>Why:</strong> System audit, 10 December.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Branch imports and new client forms stay within the branch</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A branch could import a client known only at another branch, and a new client form could fill in details from another branch&rsquo;s application.</p><p class="side now"><span>Now</span>Branch imports skip clients known only at another branch (head office can still import them), and forms fill in details only from this branch&rsquo;s applications.</p></div>
+          <p class="why"><strong>Why:</strong> System audit, 10 December: the same rule as Add client.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Saved invite messages no longer hold a working link</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The copy of each invite email kept on the system included the full set-password link.</p><p class="side now"><span>Now</span>The link is kept apart and deleted once the email service has it. The client&rsquo;s email is unchanged.</p></div>
+          <p class="why"><strong>Why:</strong> System audit, 10 December: anyone with access to the stored messages could have used the link.</p>
+        </li>
+      </ol>
+    </section>
 
     <section class="group" id="d11-money" aria-labelledby="d11-money-title">
       <h3 id="d11-money-title">Cash &amp; Bank and corrections <small>A second person on money</small></h3>
