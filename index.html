@@ -1740,12 +1740,12 @@
       <h3 id="d20-reminders-title">Reminders and backups <small>Behind the scenes</small></h3>
       <ol class="cards">
         <li class="card">
-          <div class="card-top"><h4>Reminders reach walk-in clients, and say how much and when</h4><span class="pill done">Done</span></div>
+          <div class="card-top"><h4>Reminders reach walk-in clients, and say how much and when</h4><span class="pill partly">Ready, not live yet</span></div>
           <div class="compare"><p class="side before"><span>Before</span>Clients who signed at a branch without an online account got no reminders, notices or statements at all. Emails only said “There is an update in your account”. A notice of default sent by email was cancelled before it went out. If the reminder job missed a day, that reminder was lost.</p><p class="side now"><span>Now</span>Walk-in clients are emailed at the address they chose for documents when they signed (or their application email); those without an email stay on the staff to-do list to phone. Emails carry the actual message, for example “SZL 1,875.00 is due on 25 Nov 2026 for loan 414F9EA0. Pay by MoMo…”. A notice of default always goes by email. A missed day is caught up on the next run. This goes live once LendMo’s email account is set up and the jobs are released.</p></div>
           <p class="why"><strong>Why:</strong> Almost every LendMo client is a walk-in, and they weren’t being reminded.</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Nightly backup of the database</h4><span class="pill done">Done</span></div>
+          <div class="card-top"><h4>Nightly backup of the database</h4><span class="pill partly">Ready, not live yet</span></div>
           <div class="compare"><p class="side before"><span>Before</span>There was no backup of the live database.</p><p class="side now"><span>Now</span>A nightly job copies the whole database to a separate storage area at 2am, in a folder per night, with written steps for restoring it. It starts once the storage area is created and the jobs are released.</p></div>
           <p class="why"><strong>Why:</strong> So a mistake or a fault can be undone.</p>
         </li>
