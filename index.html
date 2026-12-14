@@ -168,11 +168,71 @@
     <p class="eyebrow">LendMo loan app</p>
     <h1>What’s changed in the app</h1>
     <p class="lead">Every change to the LendMo loan app, explained simply. Newest first. Each change shows how it worked before and how it works now.</p>
-    <p class="updated">Last updated 11 December 2026</p>
+    <p class="updated">Last updated 14 December 2026</p>
     <p class="how"><span><i class="swatch before" aria-hidden="true"></i>Before: how it used to work</span><span><i class="swatch now" aria-hidden="true"></i>Now: how it works today</span></p>
   </header>
 
   <!-- Newest day first. Copy this whole <article> to start a new day. -->
+  <article class="day" id="2026-12-14" aria-labelledby="day-2026-12-14">
+    <div class="day-head">
+      <h2 id="day-2026-12-14">14 December 2026</h2>
+      <p>Following the re-grade of 14 December and testers&rsquo; reports on TaskTrack. 8 changes.</p>
+      <nav class="jump" aria-label="Sections for 14 December 2026"><a href="#d14-last">Last gaps closed <b>5</b></a> <a href="#d14-tasktrack">Tester reports <b>3</b></a></nav>
+    </div>
+
+    <section class="group" id="d14-tasktrack" aria-labelledby="d14-tasktrack-title">
+      <h3 id="d14-tasktrack-title">Tester reports <small>Add client and provider menus</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>A consultant&rsquo;s own branch on Add client</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A loan officer whose branch wasn&rsquo;t open for applications yet saw an empty &ldquo;Choose a branch&rdquo; box they couldn&rsquo;t change, with no reason. New branches seemed missing.</p><p class="side now"><span>Now</span>Their branch shows by name. If it is still being set up, the page says clients can&rsquo;t be added until it is opened under Branches &rarr; Setup, and Create client waits. A paused branch can still take clients.</p></div>
+          <p class="why"><strong>Why:</strong> Reported by testers on TaskTrack, 14 December.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Save draft where the officer is working</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Staff could only save a draft from the top of the form; the bottom had only Save and continue.</p><p class="side now"><span>Now</span>Save draft sits beside Save and continue on every step. Drafts still save themselves as before.</p></div>
+          <p class="why"><strong>Why:</strong> Reported by testers on TaskTrack, 14 December.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Mobile-money providers always offered</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A business whose Lending settings were saved before 10 December with no providers had an empty provider menu, and every wallet was refused until a Director saved the settings again.</p><p class="side now"><span>Now</span>When no providers are saved, MTN MoMo and eMali are offered and accepted. Nothing needs saving again.</p></div>
+          <p class="why"><strong>Why:</strong> Reported by testers on TaskTrack, 14 December.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="group" id="d14-last" aria-labelledby="d14-last-title">
+      <h3 id="d14-last-title">Last gaps closed <small>Client moves, messages, cash differences, requests, branch managers</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>One move request per client at a time</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A second request to move a client could replace one still waiting, without a trace on screen, and every request told all the deciders again.</p><p class="side now"><span>Now</span>A client has one waiting move request. Sending the same one again changes nothing and tells nobody again; a different one waits until the first is decided. The person who asked can withdraw it, so it never blocks the client.</p></div>
+          <p class="why"><strong>Why:</strong> Re-grade of 14 December: the last small gaps between the screens and the server.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Old messages wait when email is first switched on</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>&ldquo;Send messages that waited&rdquo; would have sent weeks-old notices of default and decisions, perhaps about loans already settled.</p><p class="side now"><span>Now</span>Only invites and messages from the last 20 hours go out together. Older ones stay behind, the screen says how many, and a Director sends any that are still right with Send again.</p></div>
+          <p class="why"><strong>Why:</strong> Re-grade of 14 December: the last small gaps between the screens and the server.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>&ldquo;Resolve difference&rdquo; only for the right person</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Everyone with the finance duty saw &ldquo;Resolve difference&rdquo;, but someone who worked that shift was refused while a colleague could do it.</p><p class="side now"><span>Now</span>The button shows only where the server accepts it. Someone on the shift sees who resolves it instead. The screen and the server use one shared rule.</p></div>
+          <p class="why"><strong>Why:</strong> Re-grade of 14 December: the last small gaps between the screens and the server.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>A Director&rsquo;s own request names who decides it</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A Director&rsquo;s own correction or write-off request showed Approve and Decline, which failed when another Director or the admin officer held the finance duty.</p><p class="side now"><span>Now</span>The page names who decides it. A Director decides their own only when nobody else can, as before. The wallet-change message no longer contradicts itself.</p></div>
+          <p class="why"><strong>Why:</strong> Re-grade of 14 December: the last small gaps between the screens and the server.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>A new branch manager takes over at first sign-in</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>After replacing a branch manager, the Director had to come back once the new manager had first signed in, and choose them then.</p><p class="side now"><span>Now</span>A new branch manager added for a branch with no manager becomes its manager when they first sign in, and the audit trail records it. The manager dialog says so.</p></div>
+          <p class="why"><strong>Why:</strong> Re-grade of 14 December: the last small gaps between the screens and the server.</p>
+        </li>
+      </ol>
+    </section>
+  </article>
+
   <article class="day" id="2026-12-11" aria-labelledby="day-2026-12-11">
     <div class="day-head">
       <h2 id="day-2026-12-11">11 December 2026</h2>
