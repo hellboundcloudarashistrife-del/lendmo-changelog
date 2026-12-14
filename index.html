@@ -176,9 +176,35 @@
   <article class="day" id="2026-12-14" aria-labelledby="day-2026-12-14">
     <div class="day-head">
       <h2 id="day-2026-12-14">14 December 2026</h2>
-      <p>Following the re-grade of 14 December and testers&rsquo; reports on TaskTrack. 15 changes.</p>
-      <nav class="jump" aria-label="Sections for 14 December 2026"><a href="#d14-drafts">Client drafts <b>3</b></a> <a href="#d14-audit">Audit trail fix <b>1</b></a> <a href="#d14-checks">Checks and safety <b>3</b></a> <a href="#d14-tasktrack">Tester reports <b>3</b></a> <a href="#d14-last">Last gaps closed <b>5</b></a></nav>
+      <p>Following the re-grade of 14 December and testers&rsquo; reports on TaskTrack. 19 changes.</p>
+      <nav class="jump" aria-label="Sections for 14 December 2026"><a href="#d14-excel">Excel import and export <b>4</b></a> <a href="#d14-drafts">Client drafts <b>3</b></a> <a href="#d14-audit">Audit trail fix <b>1</b></a> <a href="#d14-checks">Checks and safety <b>3</b></a> <a href="#d14-tasktrack">Tester reports <b>3</b></a> <a href="#d14-last">Last gaps closed <b>5</b></a></nav>
     </div>
+
+    <section class="group" id="d14-excel" aria-labelledby="d14-excel-title">
+      <h3 id="d14-excel-title">Excel import and export <small>Clients, Applications, Loans</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Exports save Excel files</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Applications, approvals, approved loans and loan lists exported CSV files only.</p><p class="side now"><span>Now</span>They export Excel (.xlsx) files. Client lists and reports already did.</p></div>
+          <p class="why"><strong>Why:</strong> Testers asked for Excel (TaskTrack M3.1).</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Import template keeps IDs starting with 0</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Typing a national ID such as 0512&hellip; into the template could turn it into a number without the 0.</p><p class="side now"><span>Now</span>The template&rsquo;s National ID, phone and postal code columns are formatted as Text. If a file still lost the 0, the row is flagged and not added.</p></div>
+          <p class="why"><strong>Why:</strong> Clients born in 2000&ndash;2009 have IDs starting with 0.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Greyed-out buttons say why</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>&ldquo;Check the file&rdquo;, Export and Print buttons were greyed out with no reason, so they looked broken.</p><p class="side now"><span>Now</span>The import says what is still needed (a file, a branch or the columns). Export and Print say they work once the page has rows.</p></div>
+          <p class="why"><strong>Why:</strong> A tester reported the buttons as not working on the cleared live site.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Skipped import rows download as Excel</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Skipped rows downloaded as a CSV file.</p><p class="side now"><span>Now</span>They download as an Excel file, with the reason for each row.</p></div>
+          <p class="why"><strong>Why:</strong> To fix and import again in the same format.</p>
+        </li>
+      </ol>
+    </section>
 
     <section class="group" id="d14-drafts" aria-labelledby="d14-drafts-title">
       <h3 id="d14-drafts-title">Client drafts <small>Clients list</small></h3>
