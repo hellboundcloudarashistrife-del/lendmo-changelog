@@ -176,9 +176,20 @@
   <article class="day" id="2026-12-14" aria-labelledby="day-2026-12-14">
     <div class="day-head">
       <h2 id="day-2026-12-14">14 December 2026</h2>
-      <p>Following the re-grade of 14 December and testers&rsquo; reports on TaskTrack. 8 changes.</p>
-      <nav class="jump" aria-label="Sections for 14 December 2026"><a href="#d14-last">Last gaps closed <b>5</b></a> <a href="#d14-tasktrack">Tester reports <b>3</b></a></nav>
+      <p>Following the re-grade of 14 December and testers&rsquo; reports on TaskTrack. 9 changes.</p>
+      <nav class="jump" aria-label="Sections for 14 December 2026"><a href="#d14-audit">Audit trail fix <b>1</b></a> <a href="#d14-last">Last gaps closed <b>5</b></a> <a href="#d14-tasktrack">Tester reports <b>3</b></a></nav>
     </div>
+
+    <section class="group" id="d14-audit" aria-labelledby="d14-audit-title">
+      <h3 id="d14-audit-title">Audit trail fix <small>Found on live</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Audit trail opens for one branch or one staff member</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Ticking a single branch, or choosing a staff member with no other filter, showed &ldquo;We couldn&rsquo;t complete that request&rdquo; instead of the timeline. Live Firestore had no index for counting those records, and a failed count stopped the whole page.</p><p class="side now"><span>Now</span>The missing indexes are added. If a count is ever refused again, the records still show, just without the total. The server log now says which index is missing, and a test checks every audit filter has its index before release.</p></div>
+          <p class="why"><strong>Why:</strong> Found by the owner on the live Audit trail, 14 December.</p>
+        </li>
+      </ol>
+    </section>
 
     <section class="group" id="d14-tasktrack" aria-labelledby="d14-tasktrack-title">
       <h3 id="d14-tasktrack-title">Tester reports <small>Add client and provider menus</small></h3>
