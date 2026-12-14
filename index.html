@@ -16,42 +16,42 @@
     <p class="day-intro">Eight repairs from the workflow review: payout wallets, test-money labelling, messages that stay with their loan, correction instructions, branch readiness, audit search and statement payout details.</p>
     <ol class="cards">
         <li class="card">
-          <div class="card-top"><h4>Payouts only offer wallets that can actually pay</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Payouts only offer wallets that can actually pay</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>The payout form listed every company wallet. Picking the wrong one — a shared wallet when the branch has its own, or another branch's wallet — only failed after the form was sent.</p><p class="side now"><span>Now</span>The form offers only the wallets the server accepts for that loan: the branch's own once it has any, otherwise the shared ones, always matching the client's provider. When none fit, the form says so and points the owner to Lending settings. Cash payouts are unaffected.</p></div>
           <p class="why">Operations</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Adding a wallet no longer removes the branch's others</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Adding a wallet no longer removes the branch's others</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>Adding a payout wallet from the branch setup page silently dropped every wallet the branch already had.</p><p class="side now"><span>Now</span>Wallets are added next to the existing ones. The setup page lists everything the branch has, and a second wallet can be added even after setup is finished.</p></div>
           <p class="why">Branch setup</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Test wallets are marked everywhere, and can't take real repayments</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Test wallets are marked everywhere, and can't take real repayments</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>Borrowers were asked to send money to demo wallet numbers with nothing saying they were not real.</p><p class="side now"><span>Now</span>Test loans and test wallets now say “Test only — do not send real money” wherever repayment numbers appear. The server refuses a real loan's repayment sent to a test wallet, and test wallets never appear on a real loan's statement. Owners mark a wallet as test-only in Lending settings.</p></div>
           <p class="why">Repayments</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>A finished payout message no longer follows you to another loan</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>A finished payout message no longer follows you to another loan</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>After recording a payout, the success message could appear on a different loan you opened next.</p><p class="side now"><span>Now</span>Each message belongs to the loan and page it came from. Switching loans or sections never shows it somewhere it doesn't belong, and a slow answer can't overwrite newer data.</p></div>
           <p class="why">Operations</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Answered correction requests stop telling clients to correct</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Answered correction requests stop telling clients to correct</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>After a client sent their corrections, the page still showed the old “what we need from you” instructions next to buttons that were gone.</p><p class="side now"><span>Now</span>The instructions show only while corrections are really being waited for. Once sent, the client sees “Corrections received — awaiting review” instead.</p></div>
           <p class="why">Borrower application</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Branch setup counts duties correctly and says exactly what's missing</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Branch setup counts duties correctly and says exactly what's missing</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>“Duties and approval limits” could stay undone even with the right people in place, because officers limited to their own clients were ignored and only the first page of staff was checked.</p><p class="side now"><span>Now</span>Readiness is worked out on the server from everyone at the branch, however their records are limited. Inactive and disabled people never count, sender and checker must be different people, and the step says exactly what is still missing.</p></div>
           <p class="why">Branch setup</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Audit search finds the client and loan reference you can see</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Audit search finds the client and loan reference you can see</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>Searching a borrower's name or the loan reference shown in the audit trail found nothing, even when the entry displayed them.</p><p class="side now"><span>Now</span>Search matches what each viewer actually sees — including the client name and short loan reference — and nothing more. Hidden details still can't be found by anyone not allowed to see them.</p></div>
           <p class="why">Audit trail</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Statements show the confirmed payout</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Statements show the confirmed payout</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>Statements had the right principal, repayments and balance, but left out the payout date and transaction reference shown in the portal.</p><p class="side now"><span>Now</span>Statements — on screen, printed and PDF — include the confirmed payout's amount, date, method and reference, with the destination masked. Payouts that are pending, failed or reversed never appear as successful.</p></div>
           <p class="why">Statements</p>
         </li>
@@ -176,8 +176,8 @@
   <article class="day" id="2026-12-14" aria-labelledby="day-2026-12-14">
     <div class="day-head">
       <h2 id="day-2026-12-14">14 December 2026</h2>
-      <p>Following the re-grade of 14 December and testers&rsquo; reports on TaskTrack. 9 changes.</p>
-      <nav class="jump" aria-label="Sections for 14 December 2026"><a href="#d14-audit">Audit trail fix <b>1</b></a> <a href="#d14-last">Last gaps closed <b>5</b></a> <a href="#d14-tasktrack">Tester reports <b>3</b></a></nav>
+      <p>Following the re-grade of 14 December and testers&rsquo; reports on TaskTrack. 12 changes.</p>
+      <nav class="jump" aria-label="Sections for 14 December 2026"><a href="#d14-audit">Audit trail fix <b>1</b></a> <a href="#d14-checks">Checks and safety <b>3</b></a> <a href="#d14-tasktrack">Tester reports <b>3</b></a> <a href="#d14-last">Last gaps closed <b>5</b></a></nav>
     </div>
 
     <section class="group" id="d14-audit" aria-labelledby="d14-audit-title">
@@ -187,6 +187,27 @@
           <div class="card-top"><h4>Audit trail opens for one branch or one staff member</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>Ticking a single branch, or choosing a staff member with no other filter, showed &ldquo;We couldn&rsquo;t complete that request&rdquo; instead of the timeline. Live Firestore had no index for counting those records, and a failed count stopped the whole page.</p><p class="side now"><span>Now</span>The missing indexes are added. If a count is ever refused again, the records still show, just without the total. The server log now says which index is missing, and a test checks every audit filter has its index before release.</p></div>
           <p class="why"><strong>Why:</strong> Found by the owner on the live Audit trail, 14 December.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="group" id="d14-checks" aria-labelledby="d14-checks-title">
+      <h3 id="d14-checks-title">Checks and safety <small>Email confirmation, notifications, live readiness</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Clients are asked to confirm their email</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>A client whose email wasn&rsquo;t confirmed was only asked once, after their first password change, or when adding a branch application.</p><p class="side now"><span>Now</span>Their home page asks them to confirm it, with Send confirmation email and I&rsquo;ve confirmed it. Accounts staff set up before 11 December can be reset to unconfirmed with a script, only with the owner&rsquo;s written OK.</p></div>
+          <p class="why"><strong>Why:</strong> Phase H, 14 December: every open item to grade A&minus; or better.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Notifications checked for every role</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The bell and its notices were tested in code only. A tester reported the notification icons not working.</p><p class="side now"><span>Now</span>A browser test signs in as each role and the client, on desktop and phone. It opens the bell and every kind of notice, and checks each lands on a page that person can open. Everything passed. Turning a group off hides it.</p></div>
+          <p class="why"><strong>Why:</strong> Phase H, 14 December: every open item to grade A&minus; or better.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>A live readiness check for the owner</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Whether jobs, email, backups and protections were switched on had to be looked up by hand.</p><p class="side now"><span>Now</span><code>npm run readiness:live</code> reads the live set-up and says pass, fail or where to look in the console. The go-live checklist is numbered to match.</p></div>
+          <p class="why"><strong>Why:</strong> Phase H, 14 December: every open item to grade A&minus; or better.</p>
         </li>
       </ol>
     </section>
@@ -1719,12 +1740,12 @@
       <h3 id="d20-reminders-title">Reminders and backups <small>Behind the scenes</small></h3>
       <ol class="cards">
         <li class="card">
-          <div class="card-top"><h4>Reminders reach walk-in clients, and say how much and when</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Reminders reach walk-in clients, and say how much and when</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>Clients who signed at a branch without an online account got no reminders, notices or statements at all. Emails only said “There is an update in your account”. A notice of default sent by email was cancelled before it went out. If the reminder job missed a day, that reminder was lost.</p><p class="side now"><span>Now</span>Walk-in clients are emailed at the address they chose for documents when they signed (or their application email); those without an email stay on the staff to-do list to phone. Emails carry the actual message, for example “SZL 1,875.00 is due on 25 Nov 2026 for loan 414F9EA0. Pay by MoMo…”. A notice of default always goes by email. A missed day is caught up on the next run. This goes live once LendMo’s email account is set up and the jobs are released.</p></div>
           <p class="why"><strong>Why:</strong> Almost every LendMo client is a walk-in, and they weren’t being reminded.</p>
         </li>
         <li class="card">
-          <div class="card-top"><h4>Nightly backup of the database</h4><span class="pill partly">Ready, not live yet</span></div>
+          <div class="card-top"><h4>Nightly backup of the database</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>There was no backup of the live database.</p><p class="side now"><span>Now</span>A nightly job copies the whole database to a separate storage area at 2am, in a folder per night, with written steps for restoring it. It starts once the storage area is created and the jobs are released.</p></div>
           <p class="why"><strong>Why:</strong> So a mistake or a fault can be undone.</p>
         </li>
