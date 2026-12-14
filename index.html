@@ -176,8 +176,8 @@
   <article class="day" id="2026-12-14" aria-labelledby="day-2026-12-14">
     <div class="day-head">
       <h2 id="day-2026-12-14">14 December 2026</h2>
-      <p>Following the re-grade of 14 December and testers&rsquo; reports on TaskTrack. 13 changes.</p>
-      <nav class="jump" aria-label="Sections for 14 December 2026"><a href="#d14-drafts">Client drafts <b>2</b></a> <a href="#d14-audit">Audit trail fix <b>1</b></a> <a href="#d14-checks">Checks and safety <b>3</b></a> <a href="#d14-tasktrack">Tester reports <b>3</b></a> <a href="#d14-last">Last gaps closed <b>5</b></a></nav>
+      <p>Following the re-grade of 14 December and testers&rsquo; reports on TaskTrack. 15 changes.</p>
+      <nav class="jump" aria-label="Sections for 14 December 2026"><a href="#d14-drafts">Client drafts <b>3</b></a> <a href="#d14-audit">Audit trail fix <b>1</b></a> <a href="#d14-checks">Checks and safety <b>3</b></a> <a href="#d14-tasktrack">Tester reports <b>3</b></a> <a href="#d14-last">Last gaps closed <b>5</b></a></nav>
     </div>
 
     <section class="group" id="d14-drafts" aria-labelledby="d14-drafts-title">
@@ -192,6 +192,11 @@
           <div class="card-top"><h4>One Status column in Clients</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>Each client had a &ldquo;Registered branch&rdquo; line under the name, and &ldquo;Waiting for approval&rdquo; sat under the name too, apart from the Loan status column.</p><p class="side now"><span>Now</span>The branch line is gone (it still shows on the client&rsquo;s record). The column is called Status and holds everything: Draft, Waiting for approval, Not approved, Branch move requested, and the loan statuses.</p></div>
           <p class="why"><strong>Why:</strong> The extra lines cluttered the list, and a client&rsquo;s approval or draft state is a status like the loan ones.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Statements leave out payouts that came back</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>If a payout was sent back by the client or the provider and staff confirmed it, the client&rsquo;s statement still showed it as paid out.</p><p class="side now"><span>Now</span>Once the money coming back is confirmed, the statement shows no payout. Until then, and for every normal loan, the payout shows as before.</p></div>
+          <p class="why"><strong>Why:</strong> A statement must not say a client received money they didn&rsquo;t keep. Found in older local work and brought over.</p>
         </li>
       </ol>
     </section>
