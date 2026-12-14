@@ -176,8 +176,8 @@
   <article class="day" id="2026-12-14" aria-labelledby="day-2026-12-14">
     <div class="day-head">
       <h2 id="day-2026-12-14">14 December 2026</h2>
-      <p>Following the re-grade of 14 December and testers&rsquo; reports on TaskTrack. 21 changes.</p>
-      <nav class="jump" aria-label="Sections for 14 December 2026"><a href="#d14-excel">Excel import and export <b>5</b></a> <a href="#d14-drafts">Client drafts <b>4</b></a> <a href="#d14-audit">Audit trail fix <b>1</b></a> <a href="#d14-checks">Checks and safety <b>3</b></a> <a href="#d14-tasktrack">Tester reports <b>3</b></a> <a href="#d14-last">Last gaps closed <b>5</b></a></nav>
+      <p>Following the re-grade of 14 December and testers&rsquo; reports on TaskTrack. 23 changes.</p>
+      <nav class="jump" aria-label="Sections for 14 December 2026"><a href="#d14-excel">Excel import and export <b>5</b></a> <a href="#d14-drafts">Client drafts <b>6</b></a> <a href="#d14-audit">Audit trail fix <b>1</b></a> <a href="#d14-checks">Checks and safety <b>3</b></a> <a href="#d14-tasktrack">Tester reports <b>3</b></a> <a href="#d14-last">Last gaps closed <b>5</b></a></nav>
     </div>
 
     <section class="group" id="d14-excel" aria-labelledby="d14-excel-title">
@@ -238,6 +238,11 @@
           <div class="card-top"><h4>Applicants are now part of Clients, with a client side panel</h4><span class="pill done">Done</span></div>
           <div class="compare"><p class="side before"><span>Before</span>People who had applied were listed separately under Applicants, and only there could you click a person to see their details at the side. Clicking a client in Clients opened their whole record straight away.</p><p class="side now"><span>Now</span>The Applicants tab is gone. Anyone who applied but isn&rsquo;t registered shows in Clients as &ldquo;Applied, not registered&rdquo;. Clicking anywhere on a client&rsquo;s row opens a side panel with their details, status and application and loan history, plus View full profile, New walk-in application, or Register client. Old Applicants links open Clients.</p></div>
           <p class="why"><strong>Why:</strong> Applicants and Clients showed the same people two ways. One list is simpler, and the side panel gives a quick look without leaving the list.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Old Applicants page code removed</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>After Applicants moved into Clients, the old Applicants screen was still built into the shared applications pages, unused.</p><p class="side after"><span>After</span>That unused screen, its sample data and its styles are gone. All Applications, Approved, Declined and sent back, Approvals &amp; Controls and Application reports work as before, and a browser test now opens each of them.</p></div>
+          <p class="why"><strong>Why:</strong> Unused code makes later changes to these pages slower and riskier.</p>
         </li>
       </ol>
     </section>
