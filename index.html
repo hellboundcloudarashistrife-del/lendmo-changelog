@@ -176,8 +176,55 @@
   <article class="day" id="2026-12-15" aria-labelledby="day-2026-12-15">
     <div class="day-head">
       <h2 id="day-2026-12-15">15 December 2026</h2>
-      <p>2 changes.</p>
+      <p>Following the check of everything LendMo asked for. 10 changes.</p>
+      <nav class="jump" aria-label="Sections for 15 December 2026"><a href="#d15-requests">LendMo&rsquo;s requests <b>8</b></a><a href="#d15-borrower">Borrower portal <b>2</b></a></nav>
     </div>
+
+    <section class="group" id="d15-requests" aria-labelledby="d15-requests-title">
+      <h3 id="d15-requests-title">LendMo&rsquo;s requests <small>Applications, Clients, Branches, Reports, Audit trail, Home page, Backups</small></h3>
+      <ol class="cards">
+        <li class="card">
+          <div class="card-top"><h4>Bank statements must meet LendMo&rsquo;s rule before approval</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The review page warned that a statement covering less than three months was too short on every application, including returning clients.</p><p class="side now"><span>Now</span>Approval waits until the statement dates are recorded and the statement covers three months on a client&rsquo;s first loan, and ends no more than a month before the application. A branch manager or Director can approve anyway by writing a reason, which goes into the audit trail.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo asks for three months of statements the first time, then a new one each month.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Audit trail shows who started and submitted each application</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Discarding a draft was recorded, but starting one and submitting an application were not in the audit trail.</p><p class="side now"><span>Now</span>The audit trail records who started each application or client draft, and who submitted each application, with the branch and amount.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo wants every action traceable to the person who did it.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Home page tells current loans from all loans, and flags long-overdue ones</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The home page showed active loans and overdue loans, but not how many loans had been paid out in total, and loans unpaid for months looked the same as ones a day late.</p><p class="side now"><span>Now</span>Directors and staff see current loans next to the number paid out in total. Loans more than 2 months overdue get their own red line with the amount.</p></div>
+          <p class="why"><strong>Why:</strong> Leon asked for total and current loans to be separate, and for long-unpaid loans to stand out.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Other branches see only whether a client has a loan</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Staff at any branch could look up a client by ID and see their loan balances and arrears amounts at other branches.</p><p class="side now"><span>Now</span>Staff at another branch see only &ldquo;has an open loan&rdquo; or &ldquo;overdue&rdquo;. Amounts and references stay with the client&rsquo;s own branch and head office.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo hasn&rsquo;t yet said how much other branches may see (question 62), so the app shares the least that still stops lending twice.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Age analysis can show one overdue band</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The age analysis always listed every open loan.</p><p class="side now"><span>Now</span>An &ldquo;Overdue band&rdquo; choice shows only loans that are current, 1&ndash;30, 31&ndash;60, 61&ndash;90 or over 90 days late, with totals and the Excel download for that band.</p></div>
+          <p class="why"><strong>Why:</strong> In the 12 November meeting LendMo asked to see, for example, only the people at 60 days.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>A new branch manager takes over cleanly</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>Choosing a new branch manager left the old one on the branch as a second manager.</p><p class="side now"><span>Now</span>The old manager leaves the branch once their open work has been handed on, and the confirmation says so.</p></div>
+          <p class="why"><strong>Why:</strong> LendMo has one manager per branch.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Application wording follows the lending settings</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The consent box always mentioned credit checks, and &ldquo;Fill in LendMo&rsquo;s terms&rdquo; left every check required.</p><p class="side now"><span>Now</span>LendMo&rsquo;s terms require the identity and wallet checks. The consent names a credit check outright only when one is required, and LendMo&rsquo;s declaration is checked word for word.</p></div>
+          <p class="why"><strong>Why:</strong> The form should promise only the checks LendMo actually does.</p>
+        </li>
+        <li class="card">
+          <div class="card-top"><h4>Backups include sign-in accounts, and a restore has been rehearsed</h4><span class="pill done">Done</span></div>
+          <div class="compare"><p class="side before"><span>Before</span>The nightly backup saved the records and documents but not the list of sign-in accounts, and no restore had been tried.</p><p class="side now"><span>Now</span>The backup also saves each account&rsquo;s email, role and link, never passwords. A restore drill puts a backup into an empty test copy and checks every record came back.</p></div>
+          <p class="why"><strong>Why:</strong> A backup only counts if it can be restored.</p>
+        </li>
+      </ol>
+    </section>
 
     <section class="group" id="d15-borrower" aria-labelledby="d15-borrower-title">
       <h3 id="d15-borrower-title">Borrower portal <small>Home</small></h3>
@@ -264,7 +311,7 @@
         </li>
         <li class="card">
           <div class="card-top"><h4>Old Applicants page code removed</h4><span class="pill done">Done</span></div>
-          <div class="compare"><p class="side before"><span>Before</span>After Applicants moved into Clients, the old Applicants screen was still built into the shared applications pages, unused.</p><p class="side after"><span>After</span>That unused screen, its sample data and its styles are gone. All Applications, Approved, Declined and sent back, Approvals &amp; Controls and Application reports work as before, and a browser test now opens each of them.</p></div>
+          <div class="compare"><p class="side before"><span>Before</span>After Applicants moved into Clients, the old Applicants screen was still built into the shared applications pages, unused.</p><p class="side now"><span>Now</span>That unused screen, its sample data and its styles are gone. All Applications, Approved, Declined and sent back, Approvals &amp; Controls and Application reports work as before, and a browser test now opens each of them.</p></div>
           <p class="why"><strong>Why:</strong> Unused code makes later changes to these pages slower and riskier.</p>
         </li>
       </ol>
